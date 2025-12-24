@@ -1,0 +1,57 @@
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
+frontend/.parcel-cache/
+frontend/.vite/
+
+# Python / Backend
+__pycache__/
+backend/__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.so
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+.cache/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual Environments
+env/
+venv/
+.venv/
+backend/env/
+backend/venv/
+backend/.venv/
+
+# Storage & Databases
+storage/
+data/
+*.sqlite3
+*.db
+results_db.sqlite3
+
+# Logs
+*.log
+logs/
+backend.log
+
+# Environment files
+.env
+.env.*
+*.env
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
